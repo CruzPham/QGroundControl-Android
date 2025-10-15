@@ -1,0 +1,21 @@
+# ninja log v7
+4	133	7806867149108777	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-mkdir	29844a29a729b4d2
+4	133	7806867149108777	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-mkdir	29844a29a729b4d2
+133	5752	7806867205613593	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-download	122453d212534bf
+133	5752	7806867205613593	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-download	122453d212534bf
+5752	5972	7806867205673594	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-update	1843e5fed8cdbcc6
+5752	5972	7806867205673594	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-update	1843e5fed8cdbcc6
+5972	6054	7806867208628275	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-patch	19491536138af594
+5972	6054	7806867208628275	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-patch	19491536138af594
+6054	6133	7806867209420866	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-configure	984ef57fb211204a
+6054	6133	7806867209420866	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-configure	984ef57fb211204a
+6133	6212	7806867210206023	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-build	99f4e9ea3af26823
+6133	6212	7806867210206023	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-build	99f4e9ea3af26823
+6212	6295	7806867211037946	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-install	d24de5a3227d659c
+6212	6295	7806867211037946	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-install	d24de5a3227d659c
+6295	6372	7806867211812370	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-test	bb21d0be55397bc2
+6295	6372	7806867211812370	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-test	bb21d0be55397bc2
+6372	6481	7806867212889477	CMakeFiles/mavlink-populate-complete	c792286952120336
+6372	6481	7806867212889477	mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-done	c792286952120336
+6372	6481	7806867212889477	C:/QGroundControl/_deps/mavlink-subbuild/CMakeFiles/mavlink-populate-complete	c792286952120336
+6372	6481	7806867212889477	C:/QGroundControl/_deps/mavlink-subbuild/mavlink-populate-prefix/src/mavlink-populate-stamp/mavlink-populate-done	c792286952120336

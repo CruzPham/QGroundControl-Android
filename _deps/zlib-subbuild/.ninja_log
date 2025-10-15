@@ -1,0 +1,21 @@
+# ninja log v7
+4	84	7806867319062411	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-mkdir	13d933c06cc532dc
+4	84	7806867319062411	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-mkdir	13d933c06cc532dc
+84	3398	7806867352205450	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-download	524f228b0de495d1
+84	3398	7806867352205450	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-download	524f228b0de495d1
+3399	5783	7806867352274477	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-update	3c6efa7d4889be59
+3399	5783	7806867352274477	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-update	3c6efa7d4889be59
+5783	5863	7806867376850870	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-patch	9e066cdfd4b08a
+5783	5863	7806867376850870	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-patch	9e066cdfd4b08a
+5863	5944	7806867377652051	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-configure	4d482961de4768d9
+5863	5944	7806867377652051	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-configure	4d482961de4768d9
+5944	6031	7806867378532333	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-build	24fcb80470ad044a
+5944	6031	7806867378532333	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-build	24fcb80470ad044a
+6031	6110	7806867379313932	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-install	821e59d37d0fd410
+6031	6110	7806867379313932	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-install	821e59d37d0fd410
+6110	6188	7806867380102227	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-test	885c8a855956de6f
+6110	6188	7806867380102227	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-test	885c8a855956de6f
+6188	6297	7806867381191994	CMakeFiles/zlib-populate-complete	7e9d20502d5a0872
+6188	6297	7806867381191994	zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-done	7e9d20502d5a0872
+6188	6297	7806867381191994	C:/QGroundControl/_deps/zlib-subbuild/CMakeFiles/zlib-populate-complete	7e9d20502d5a0872
+6188	6297	7806867381191994	C:/QGroundControl/_deps/zlib-subbuild/zlib-populate-prefix/src/zlib-populate-stamp/zlib-populate-done	7e9d20502d5a0872

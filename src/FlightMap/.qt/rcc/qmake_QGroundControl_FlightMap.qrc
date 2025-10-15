@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/FlightMap">
+    <file alias="qmldir">C:/QGroundControl/qml/QGroundControl/FlightMap/qmldir</file>
+  </qresource>
+</RCC>
+

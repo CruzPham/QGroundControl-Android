@@ -1,0 +1,21 @@
+# ninja log v7
+4	88	7806867217411064	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-mkdir	4c8ecf5c7625ccd2
+4	88	7806867217411064	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-mkdir	4c8ecf5c7625ccd2
+88	2808	7806867244628037	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-download	db552930170da3e6
+88	2808	7806867244628037	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-download	db552930170da3e6
+2808	5099	7806867244693114	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-update	5263c847235b017b
+2808	5099	7806867244693114	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-update	5263c847235b017b
+5099	5183	7806867268377404	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-patch	56c34f4d35586574
+5099	5183	7806867268377404	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-patch	56c34f4d35586574
+5183	5308	7806867269328998	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-configure	64e90fe91256ef12
+5183	5308	7806867269328998	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-configure	64e90fe91256ef12
+5309	5390	7806867270420751	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-build	90e9401bec800d41
+5309	5390	7806867270420751	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-build	90e9401bec800d41
+5390	5468	7806867271228038	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-install	3e58bfae712104fd
+5390	5468	7806867271228038	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-install	3e58bfae712104fd
+5468	5548	7806867272022445	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-test	ae200a7725d1d4ff
+5468	5548	7806867272022445	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-test	ae200a7725d1d4ff
+5548	5657	7806867273121591	CMakeFiles/libevents-populate-complete	4c0443e3b158eefd
+5548	5657	7806867273121591	libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-done	4c0443e3b158eefd
+5548	5657	7806867273121591	C:/QGroundControl/_deps/libevents-subbuild/CMakeFiles/libevents-populate-complete	4c0443e3b158eefd
+5548	5657	7806867273121591	C:/QGroundControl/_deps/libevents-subbuild/libevents-populate-prefix/src/libevents-populate-stamp/libevents-populate-done	4c0443e3b158eefd

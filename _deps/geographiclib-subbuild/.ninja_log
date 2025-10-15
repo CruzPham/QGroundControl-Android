@@ -1,0 +1,21 @@
+# ninja log v7
+5	87	7806867526157633	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-mkdir	7192349e29d7fc60
+5	87	7806867526157633	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-mkdir	7192349e29d7fc60
+87	5307	7806867578364949	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-download	8f901dbe9b718121
+87	5307	7806867578364949	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-download	8f901dbe9b718121
+5307	5527	7806867578425377	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-update	1d8ddde43e3f3389
+5307	5527	7806867578425377	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-update	1d8ddde43e3f3389
+5527	5660	7806867581889839	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-patch	59467525c58dc882
+5527	5660	7806867581889839	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-patch	59467525c58dc882
+5660	5739	7806867582676700	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-configure	1c05816817b046dc
+5660	5739	7806867582676700	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-configure	1c05816817b046dc
+5739	5818	7806867583473315	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-build	183d0ecfd52114cd
+5739	5818	7806867583473315	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-build	183d0ecfd52114cd
+5818	5900	7806867584278261	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-install	4997d3e54afb6ddf
+5818	5900	7806867584278261	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-install	4997d3e54afb6ddf
+5900	5977	7806867585060887	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-test	fbf063b58eac1843
+5900	5977	7806867585060887	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-test	fbf063b58eac1843
+5977	6083	7806867586118984	CMakeFiles/geographiclib-populate-complete	378d618d7a763ccc
+5977	6083	7806867586118984	geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-done	378d618d7a763ccc
+5977	6083	7806867586118984	C:/QGroundControl/_deps/geographiclib-subbuild/CMakeFiles/geographiclib-populate-complete	378d618d7a763ccc
+5977	6083	7806867586118984	C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/src/geographiclib-populate-stamp/geographiclib-populate-done	378d618d7a763ccc

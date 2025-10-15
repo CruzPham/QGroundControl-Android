@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=C:/Program Files/CMake/bin/cmake.exe;-Dcan_fetch=YES;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/tmp/geographiclib-populate-gitupdate.cmake
+command (disconnected)=C:/Program Files/CMake/bin/cmake.exe;-Dcan_fetch=NO;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/geographiclib-subbuild/geographiclib-populate-prefix/tmp/geographiclib-populate-gitupdate.cmake
+work_dir=C:/QGroundControl/cpm_modules/geographiclib/fc28e7f5da01b611d80e298418a7eadc3fda5ab1

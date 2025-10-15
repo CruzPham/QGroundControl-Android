@@ -1,0 +1,21 @@
+# ninja log v7
+5	83	7806867487779132	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-mkdir	6635c7e13e6d0007
+5	83	7806867487779132	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-mkdir	6635c7e13e6d0007
+83	2687	7806867513799060	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-download	51f2939dd29a5a2a
+83	2687	7806867513799060	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-download	51f2939dd29a5a2a
+2687	2907	7806867513889098	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-update	9a96d140b2b097cd
+2687	2907	7806867513889098	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-update	9a96d140b2b097cd
+2907	2983	7806867516771304	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-patch	440f4f9367fbb1a8
+2907	2983	7806867516771304	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-patch	440f4f9367fbb1a8
+2983	3062	7806867517568720	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-configure	a80fffe557a50f01
+2983	3062	7806867517568720	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-configure	a80fffe557a50f01
+3062	3178	7806867518726520	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-build	e82dd612ec9db752
+3062	3178	7806867518726520	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-build	e82dd612ec9db752
+3178	3255	7806867519496205	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-install	ccfbb56d4695246b
+3178	3255	7806867519496205	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-install	ccfbb56d4695246b
+3255	3350	7806867520451297	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-test	7b469a856e847e25
+3255	3350	7806867520451297	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-test	7b469a856e847e25
+3350	3454	7806867521493128	CMakeFiles/xz-embedded-populate-complete	836737f1169ba79b
+3350	3454	7806867521493128	xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-done	836737f1169ba79b
+3350	3454	7806867521493128	C:/QGroundControl/_deps/xz-embedded-subbuild/CMakeFiles/xz-embedded-populate-complete	836737f1169ba79b
+3350	3454	7806867521493128	C:/QGroundControl/_deps/xz-embedded-subbuild/xz-embedded-populate-prefix/src/xz-embedded-populate-stamp/xz-embedded-populate-done	836737f1169ba79b

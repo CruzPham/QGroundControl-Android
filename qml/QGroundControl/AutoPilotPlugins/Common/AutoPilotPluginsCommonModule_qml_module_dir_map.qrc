@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/AutoPilotPlugins/Common">C:/QGroundControl/qml/QGroundControl/AutoPilotPlugins/Common</file>
+
+  </qresource>
+</RCC>

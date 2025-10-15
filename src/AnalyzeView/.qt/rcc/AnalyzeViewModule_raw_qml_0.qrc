@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/AnalyzeView/">
+    <file alias="AnalyzeView.qml">C:/QGroundControl/src/AnalyzeView/AnalyzeView.qml</file>
+    <file alias="GeoTagPage.qml">C:/QGroundControl/src/AnalyzeView/GeoTagPage.qml</file>
+    <file alias="LogDownloadPage.qml">C:/QGroundControl/src/AnalyzeView/LogDownloadPage.qml</file>
+    <file alias="MAVLinkConsolePage.qml">C:/QGroundControl/src/AnalyzeView/MAVLinkConsolePage.qml</file>
+    <file alias="MAVLinkInspectorPage.qml">C:/QGroundControl/src/AnalyzeView/MAVLinkInspectorPage.qml</file>
+    <file alias="VibrationPage.qml">C:/QGroundControl/src/AnalyzeView/VibrationPage.qml</file>
+  </qresource>
+</RCC>
+

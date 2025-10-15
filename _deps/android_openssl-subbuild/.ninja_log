@@ -1,0 +1,21 @@
+# ninja log v7
+4	95	7806866695966661	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-mkdir	5dfed4438df36049
+4	95	7806866695966661	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-mkdir	5dfed4438df36049
+96	11919	7806866814198677	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-download	ac89802340a9b113
+96	11919	7806866814198677	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-download	ac89802340a9b113
+11919	12000	7806866815009714	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-update	9d6fbd9fad99849e
+11919	12000	7806866815009714	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-update	9d6fbd9fad99849e
+12000	12076	7806866815776652	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-patch	beaa8d0113b38946
+12000	12076	7806866815776652	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-patch	beaa8d0113b38946
+12076	12153	7806866816538194	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-configure	717b35cb09068053
+12076	12153	7806866816538194	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-configure	717b35cb09068053
+12153	12230	7806866817313088	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-build	a6ec7c8d8452cfa1
+12153	12230	7806866817313088	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-build	a6ec7c8d8452cfa1
+12231	12308	7806866818091490	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-install	bd406ceab59794ca
+12231	12308	7806866818091490	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-install	bd406ceab59794ca
+12308	12384	7806866818848553	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-test	9f9f694189e1ac7
+12308	12384	7806866818848553	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-test	9f9f694189e1ac7
+12384	12498	7806866819956094	CMakeFiles/android_openssl-populate-complete	86027782c6c4ec6e
+12384	12498	7806866819956094	android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-done	86027782c6c4ec6e
+12384	12498	7806866819956094	C:/QGroundControl/_deps/android_openssl-subbuild/CMakeFiles/android_openssl-populate-complete	86027782c6c4ec6e
+12384	12498	7806866819956094	C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/android_openssl-populate-done	86027782c6c4ec6e

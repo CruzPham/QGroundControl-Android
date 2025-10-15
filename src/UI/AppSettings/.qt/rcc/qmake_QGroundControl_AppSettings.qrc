@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/AppSettings">
+    <file alias="qmldir">C:/QGroundControl/qml/QGroundControl/AppSettings/qmldir</file>
+  </qresource>
+</RCC>
+

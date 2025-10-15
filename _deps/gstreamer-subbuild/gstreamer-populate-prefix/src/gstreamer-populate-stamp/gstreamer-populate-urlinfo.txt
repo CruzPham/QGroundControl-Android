@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=C:/Program Files/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/gstreamer-subbuild/gstreamer-populate-prefix/src/gstreamer-populate-stamp/download-gstreamer-populate.cmake;COMMAND;C:/Program Files/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/gstreamer-subbuild/gstreamer-populate-prefix/src/gstreamer-populate-stamp/verify-gstreamer-populate.cmake;COMMAND;C:/Program Files/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/gstreamer-subbuild/gstreamer-populate-prefix/src/gstreamer-populate-stamp/extract-gstreamer-populate.cmake
+source_dir=C:/QGroundControl/cpm_modules/gstreamer/e8c30675f9e5398db84aa8cdc909f466ba7e8458
+work_dir=C:/QGroundControl/cpm_modules/gstreamer
+url(s)=https://gstreamer.freedesktop.org/data/pkg/android/1.22.12/gstreamer-1.0-android-universal-1.22.12.tar.xz
+hash=
+      no_extract=
+

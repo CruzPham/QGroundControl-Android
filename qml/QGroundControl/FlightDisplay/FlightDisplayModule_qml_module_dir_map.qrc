@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qml/QGroundControl/FlightDisplay">C:/QGroundControl/qml/QGroundControl/FlightDisplay</file>
+
+  </qresource>
+</RCC>

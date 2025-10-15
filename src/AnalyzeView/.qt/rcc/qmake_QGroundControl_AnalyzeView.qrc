@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/AnalyzeView">
+    <file alias="qmldir">C:/QGroundControl/qml/QGroundControl/AnalyzeView/qmldir</file>
+  </qresource>
+</RCC>
+

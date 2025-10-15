@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=C:/Program Files/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/download-android_openssl-populate.cmake;COMMAND;C:/Program Files/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/verify-android_openssl-populate.cmake;COMMAND;C:/Program Files/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/QGroundControl/_deps/android_openssl-subbuild/android_openssl-populate-prefix/src/android_openssl-populate-stamp/extract-android_openssl-populate.cmake
+source_dir=C:/QGroundControl/cpm_modules/android_openssl/1bc127d78609e0af2387cf327cf2298853523b72
+work_dir=C:/QGroundControl/cpm_modules/android_openssl
+url(s)=https://github.com/KDAB/android_openssl/archive/refs/heads/master.zip
+hash=
+      no_extract=
+

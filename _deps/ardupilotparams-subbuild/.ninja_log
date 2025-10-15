@@ -1,0 +1,21 @@
+# ninja log v7
+4	85	7806866916380966	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-mkdir	d4330adad1f8c715
+4	85	7806866916380966	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-mkdir	d4330adad1f8c715
+86	9387	7806867009405706	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-download	5fc956d2b52f5d2d
+86	9387	7806867009405706	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-download	5fc956d2b52f5d2d
+9388	12848	7806867009475876	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-update	dbceb86571de6d22
+9388	12848	7806867009475876	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-update	dbceb86571de6d22
+12848	12928	7806867044810538	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-patch	1348172fad826368
+12848	12928	7806867044810538	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-patch	1348172fad826368
+12928	13007	7806867045605623	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-configure	ac0c20a77d857385
+12928	13007	7806867045605623	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-configure	ac0c20a77d857385
+13008	13087	7806867046399135	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-build	15fc347c87ee5e7f
+13008	13087	7806867046399135	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-build	15fc347c87ee5e7f
+13087	13167	7806867047206137	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-install	9466f76e8f08d9e
+13087	13167	7806867047206137	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-install	9466f76e8f08d9e
+13168	13249	7806867048014726	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-test	76cddf765a129862
+13168	13249	7806867048014726	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-test	76cddf765a129862
+13249	13357	7806867049101951	CMakeFiles/ardupilotparams-populate-complete	b7dca46f6c0e428c
+13249	13357	7806867049101951	ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-done	b7dca46f6c0e428c
+13249	13357	7806867049101951	C:/QGroundControl/_deps/ardupilotparams-subbuild/CMakeFiles/ardupilotparams-populate-complete	b7dca46f6c0e428c
+13249	13357	7806867049101951	C:/QGroundControl/_deps/ardupilotparams-subbuild/ardupilotparams-populate-prefix/src/ardupilotparams-populate-stamp/ardupilotparams-populate-done	b7dca46f6c0e428c

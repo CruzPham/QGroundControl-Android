@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qml/QGroundControl/ScreenTools">
+    <file alias="qmldir">C:/QGroundControl/qml/QGroundControl/ScreenTools/qmldir</file>
+  </qresource>
+</RCC>
+

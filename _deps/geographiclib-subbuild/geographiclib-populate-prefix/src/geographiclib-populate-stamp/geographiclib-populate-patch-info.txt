@@ -1,0 +1,6 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The update step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command=C:/Program Files/Git/usr/bin/patch.exe;-p1;-i;C:/QGroundControl/src/Utilities/Geo/geographiclib.patch
+work_dir=C:/QGroundControl/cpm_modules/geographiclib/fc28e7f5da01b611d80e298418a7eadc3fda5ab1

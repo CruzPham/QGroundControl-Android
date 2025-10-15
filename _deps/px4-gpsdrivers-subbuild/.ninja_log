@@ -1,0 +1,21 @@
+# ninja log v7
+4	84	7806867072411767	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-mkdir	3ba3d65310e452c1
+4	84	7806867072411767	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-mkdir	3ba3d65310e452c1
+85	3334	7806867104906076	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-download	f3aee068f9da23ea
+85	3334	7806867104906076	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-download	f3aee068f9da23ea
+3334	6267	7806867104970091	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-update	b4baaf5ec3eb36d7
+3334	6267	7806867104970091	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-update	b4baaf5ec3eb36d7
+6267	6359	7806867135152525	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-patch	e1ad5a74c26a9921
+6267	6359	7806867135152525	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-patch	e1ad5a74c26a9921
+6359	6530	7806867136491625	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-configure	562529ec6e917873
+6359	6530	7806867136491625	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-configure	562529ec6e917873
+6530	6737	7806867137661791	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-build	e22b3b02fed1789a
+6530	6737	7806867137661791	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-build	e22b3b02fed1789a
+6737	6816	7806867139734231	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-install	8b0df4ea269e4818
+6737	6816	7806867139734231	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-install	8b0df4ea269e4818
+6817	6980	7806867141374046	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-test	f4ad0f3e84a43480
+6817	6980	7806867141374046	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-test	f4ad0f3e84a43480
+6981	7165	7806867142488977	CMakeFiles/px4-gpsdrivers-populate-complete	95db220b299061bf
+6981	7165	7806867142488977	px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-done	95db220b299061bf
+6981	7165	7806867142488977	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/CMakeFiles/px4-gpsdrivers-populate-complete	95db220b299061bf
+6981	7165	7806867142488977	C:/QGroundControl/_deps/px4-gpsdrivers-subbuild/px4-gpsdrivers-populate-prefix/src/px4-gpsdrivers-populate-stamp/px4-gpsdrivers-populate-done	95db220b299061bf

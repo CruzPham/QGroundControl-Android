@@ -1,0 +1,21 @@
+# ninja log v7
+5	85	7806867629665049	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-mkdir	26e5587247b80717
+5	85	7806867629665049	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-mkdir	26e5587247b80717
+86	3040	7806867659206382	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-download	60dd6a0eaee6cc9
+86	3040	7806867659206382	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-download	60dd6a0eaee6cc9
+3040	3261	7806867659274430	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-update	412ff60f481effff
+3040	3261	7806867659274430	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-update	412ff60f481effff
+3261	3342	7806867662235857	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-patch	385cff59584d8b41
+3261	3342	7806867662235857	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-patch	385cff59584d8b41
+3342	3420	7806867663011041	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-configure	3418329b9dcfbaa5
+3342	3420	7806867663011041	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-configure	3418329b9dcfbaa5
+3420	3499	7806867663798810	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-build	270885b403f284d6
+3420	3499	7806867663798810	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-build	270885b403f284d6
+3499	3577	7806867664580086	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-install	9e4d692a8a55e6b5
+3499	3577	7806867664580086	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-install	9e4d692a8a55e6b5
+3578	3654	7806867665349758	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-test	159ec5b369ac67b9
+3578	3654	7806867665349758	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-test	159ec5b369ac67b9
+3654	3764	7806867666444936	CMakeFiles/shapelib-populate-complete	9e8ddc50a36887b6
+3654	3764	7806867666444936	shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-done	9e8ddc50a36887b6
+3654	3764	7806867666444936	C:/QGroundControl/_deps/shapelib-subbuild/CMakeFiles/shapelib-populate-complete	9e8ddc50a36887b6
+3654	3764	7806867666444936	C:/QGroundControl/_deps/shapelib-subbuild/shapelib-populate-prefix/src/shapelib-populate-stamp/shapelib-populate-done	9e8ddc50a36887b6
