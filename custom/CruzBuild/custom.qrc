@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/custom">
+    <file>qml/Theme.qml</file>
+  </qresource>
+</RCC>

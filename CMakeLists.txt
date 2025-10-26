@@ -191,9 +191,10 @@ endif()
 #                Custom Build Configuration
 #######################################################
 
-if(QGC_CUSTOM_BUILD)
+if(QGC_CUSTOM_BUILD AND EXISTS "${CMAKE_SOURCE_DIR}/custom/CMakeLists.txt")
     add_subdirectory(custom)
 endif()
+
 
 #######################################################
 #                QGroundControl Resources
